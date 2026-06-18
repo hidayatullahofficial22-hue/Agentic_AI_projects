@@ -1,0 +1,25 @@
+Report on Top 5 Highest-Paying AI Jobs (Approximate Hourly Salary)
+
+Assumptions: 40 hours/week, 50 weeks/year = 2000 working hours per year
+
+1. AI Architect
+   Annual Salary: $180,000
+   Approximate Hourly Salary: $90.00
+
+2. AI Research Scientist
+   Annual Salary: $175,000
+   Approximate Hourly Salary: $87.50
+
+3. Machine Learning Engineer
+   Annual Salary: $160,000
+   Approximate Hourly Salary: $80.00
+
+4. NLP Engineer
+   Annual Salary: $155,000
+   Approximate Hourly Salary: $77.50
+
+5. Robotics Engineer (AI focus)
+   Annual Salary: $150,000
+   Approximate Hourly Salary: $75.00
+
+Note: Annual salaries are approximate and can vary based on experience, location, and company.
